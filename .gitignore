@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Sphinx / Build
+_build/
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# System / OS
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Git
+.ipynb_checkpoints/
